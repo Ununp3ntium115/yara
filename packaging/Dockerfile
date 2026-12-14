@@ -62,7 +62,7 @@ RUN strip target/release/r-yara-cli target/release/r-yara-pyro
 # ============================================
 # Stage 2: Runtime image
 # ============================================
-FROM alpine:3.24.3
+FROM alpine:3.25.0
 
 # Install runtime dependencies
 RUN apk add --no-cache \
